@@ -1,0 +1,244 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url ('fonts/Roboto-Regular.ttf') format(.ttf);
+}
+
+html {
+    scroll-padding-top: 84px;
+}
+:root {
+    --font-size-100: 0.75rem;   /* 12px */
+    --font-size-200: 0.875rem;  /* 14px */
+    --font-size-300: 1rem;      /* 16px */
+    --font-size-400: 1.125rem;  /* 18px */
+    --font-size-500: 1.5rem;    /* 24px */
+    --font-size-600: 2rem;      /* 32px */
+    --font-size-700: 3rem;      /* 48px */
+    --font-size-800: 4rem;      /* 64px */
+    --font-size-900: 4.5rem;    /* 72px */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Roboto', sans-serif;
+}
+
+/*======================== HEADER ========================*/
+
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    top: 0;
+    height: 84px;
+    position: fixed;
+    background-color: #007765;
+}
+
+.logo {
+    align-self: center;
+    padding-left: 4.5%;
+}
+
+.logo img {
+    width: 184px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    align-self: center;
+    padding-right: 4.5%;
+    font-family: 'Roboto', sans-serif;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    list-style: none;
+    font-size: var(--font-size-500);
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-list li:not(:last-child)::after {
+    content: "|";
+    margin-left: 16px;
+    color: white;
+}
+
+/*===================== jumbotron ================*/
+
+.jumbotron {
+    background-image:url('/img/jumbotron.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    margin-top: 84px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Решение проблемы: */
+    min-height: 60vh; /* Занимает 60% высоты экрана */
+    padding: 40px;    /* Чтобы текст не лип к краям на мобилках */
+}
+
+h1 {
+    font-size: var(--font-size-900);
+    color: white;
+}
+
+/*=============== PROBLEMS =================*/
+
+.problem {
+    width: 100%;
+    display: block;
+    background-color: rgb(238, 238, 238);
+    padding-bottom: 9.2vh;
+}
+
+.problem h2 {
+    font-size: var(--font-size-800);
+    font-weight: 500;
+    color: #007765;
+    text-align: center;
+    padding: 4.8vh 0;
+}
+
+.problem p {
+    margin-bottom: var(--font-size-600);
+    font-size: var(--font-size-600);
+    font-weight: 400;
+    padding: 0 4.583vw;
+    line-height: 100%;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.hero {
+    background-image: url(/img/hero.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Решение проблемы: */
+    min-height: 60vh; /* Занимает 60% высоты экрана */
+    padding: 40px;    /* Чтобы текст не лип к краям на мобилках */
+}
+
+.hero p {
+    font-size: var(--font-size-700);
+    font-weight: 500;
+    line-height: 100%;
+    color: white;
+    text-align: center;
+    padding: 12.8vh 13.583vw;
+}
+
+.ppc h2{
+    font-size: var(--font-size-800);
+    font-weight: 500;
+    text-align: center;
+    padding: 4.8vh 0;
+    color: #007765;
+}
+
+.ppc-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.ppc-content img {
+    width: 115px;
+    height: 115px;
+    flex-shrink: 0;
+}
+
+.ppc-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.ppc p {
+    margin-bottom: 2.5rem;
+    font-size: var(--font-size-600);
+    font-weight: 400;
+}
+
+.ppc .italics {
+    font-style: italic;
+}
+
+.team {
+    background-color: rgb(238, 238, 238);
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 30px;
+    padding: 4.8vh 0 9.4vh 0;
+}
+
+.team h2{
+    grid-column: 1/4;
+    font-size: var(--font-size-800);
+    font-weight: 500;
+    text-align: center;
+    padding: 4.8vh 0;
+    color: #007765;
+}
+
+.team h3{
+    font-size: var(--font-size-500);
+    font-weight: 700;
+    text-align: center;
+    color: #007765;
+}
+
+.team p{
+    font-size: var(--font-size-400);
+    font-weight: 400;
+    text-align: center;
+    font-style: italic;
+    color: black
+}
+.team img {
+    width: 168px;
+    height: 168px;
+}
+
+.team figure {
+    justify-self: center;
+}
+
+footer {
+    display: block;
+    background-color: #333333;
+}
+
+footer p {
+    font-size: var(--font-size-400);
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    padding: 6.4vh 28.333vw;
+}
