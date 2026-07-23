@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'Roboto';
-    src: url ('fonts/Roboto-Regular.ttf') format(.ttf);
+    src: url('fonts/Roboto-Regular.ttf') format('truetype');
 }
 
 html {
@@ -81,7 +81,7 @@ nav {
 /*===================== jumbotron ================*/
 
 .jumbotron {
-    background-image:url('/img/jumbotron.png');
+    background-image: url('img/jumbotron.png');
     background-size: cover;
     background-position: center;
     width: 100%;
@@ -131,7 +131,7 @@ h1 {
 }
 
 .hero {
-    background-image: url(/img/hero.png);
+    background-image: url(img/hero.png);
     background-size: cover;
     background-position: center;
     width: 100%;
